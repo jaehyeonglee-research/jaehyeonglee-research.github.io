@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Neuromorphic computing and monolithic 3D integration (M3D), including ECRAM, wafer-scale III–N remote epitaxy, and microLEDs.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Research · Jaehyeong Lee</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="wordmark" href="index.html">Jaehyeong Lee</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="profile.html">Profile</a>
+        <a href="collaborators.html">Collaborators</a>
+        <a href="news.html">News</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <header class="detail-header">
+      <div class="wrap">
+        <h1>Research</h1>
+        <p>My research focuses on neuromorphic computing and monolithic 3D integration (M3D).</p>
+        <nav class="jump-links" aria-label="On this page"><a href="#neuromorphic">Neuromorphic Computing</a><a href="#m3d">Monolithic 3D Integration (M3D)</a><a href="#methods">Methods</a><a href="#earlier-work">Earlier Work</a></nav>
+      </div>
+    </header>
+
+    <div class="wrap detail-body">
+      <section id="neuromorphic" class="research-theme" aria-labelledby="neuromorphic-title">
+        <div class="research-intro">
+          <h2 id="neuromorphic-title">Neuromorphic Computing</h2>
+          <p>I study electrochemical random-access memory (ECRAM) for analog synaptic arrays, with projects on device geometry, channel engineering, and ion-conducting electrolytes.</p>
+        </div>
+        <div class="research-projects">
+          <div class="research-project" id="ecram">
+            <h3>Vertical ECRAM and Channel Engineering</h3>
+            <p>I investigate vertically stacked metal-oxide ECRAM for high-density arrays and use plasma-enhanced atomic layer deposition and in-situ atomic layer reduction to control defects in TiO₂₋ₓ channels and tune synaptic weight updates.</p>
+            <div class="inline-links"><a href="publications.html#vertical-ecram">Journal paper</a><a href="news.html#neuronics26">Neuronics26 talk</a></div>
+          </div>
+          <div class="research-project" id="sdc">
+            <h3 id="fast-switching-ecram">CMOS-compatible fast-switching metal-oxide ECRAM</h3>
+            <p>I use doping to engineer oxygen-ion transport in the electrolyte for faster synaptic weight updates. The resulting CMOS-compatible metal-oxide ECRAM achieves a switching time of 10 ns.</p>
+          </div>
+        </div>
+        <section class="research-results" aria-labelledby="esserc-results-title">
+          <div class="section-heading">
+            <h3 id="esserc-results-title">Vertical ECRAM Results</h3>
+            <a class="section-link" href="publications.html#esserc-2026">ESSERC 2026 paper</a>
+          </div>
+          <div class="research-figures">
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/esserc-ecram-device.webp" width="579" height="474" loading="lazy" decoding="async" alt="Cross-sectional TEM image of a vertical ECRAM cell showing the gate, source, and drain">
+              </div>
+              <figcaption><span class="research-figure-title">Device cross-section</span>Cross-sectional TEM of the vertical ECRAM cell</figcaption>
+            </figure>
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/esserc-ecram-array-detail.webp" width="756" height="342" loading="lazy" decoding="async" alt="Optical micrographs of the 64 × 64 vertical ECRAM cross-point array and an enlarged view of one cell">
+              </div>
+              <figcaption><span class="research-figure-title">64 × 64 array</span>Optical micrographs of the cross-point array and a single cell</figcaption>
+            </figure>
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/esserc-ecram-pulse-programming.webp" width="1047" height="477" loading="lazy" decoding="async" alt="Programming waveforms around 5 ns and normalized conductance changes during repeated potentiation and depression">
+              </div>
+              <figcaption><span class="research-figure-title">~5 ns programming</span>Pulse waveforms and conductance changes during potentiation and depression</figcaption>
+            </figure>
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/esserc-ecram-tiki-taka.webp" width="1086" height="537" loading="lazy" decoding="async" alt="Linear regression before and after training and the evolution of the A and C weights">
+              </div>
+              <figcaption><span class="research-figure-title">Tiki-Taka training</span>Weight evolution in a single-parameter linear regression task</figcaption>
+            </figure>
+          </div>
+          <p class="research-source">Panels from my dissertation, adapted from Son and <u>Lee</u> et al., IEEE ESSERC 2026.</p>
+        </section>
+      </section>
+      <section id="m3d" class="research-theme" aria-labelledby="m3d-title">
+        <div class="research-intro">
+          <h2 id="m3d-title">Monolithic 3D Integration (M3D)</h2>
+          <p class="meta">Collaboration with the <a href="collaborators.html#jeehwan-kim">Jeehwan Kim Research Group at MIT</a></p>
+          <p id="integration">I study how to grow and transfer crystalline semiconductor layers for integration with other devices.</p>
+        </div>
+        <div class="research-projects">
+          <div class="research-project" id="remote-epitaxy">
+            <h3>Wafer-Scale Remote Epitaxy</h3>
+            <p>We use liquid-phase atomic-layer exfoliation to prepare uniform graphene buffer layers on SiC for wafer-scale III–nitride remote epitaxy. We also explore 2D-material-based transfer to integrate the resulting III–nitride membranes.</p>
+            <div class="inline-links"><a href="news.html#graphene-epitaxy">Graphene buffer layer presentation</a></div>
+          </div>
+          <div class="research-project" id="microled">
+            <h3>Application · microLED Light Engines</h3>
+            <p>One application is integrating III–N membranes into high-pixel-density, efficient microLED light engines for augmented reality.</p>
+          </div>
+        </div>
+        <section class="research-results" aria-labelledby="m3d-results-title">
+          <div class="section-heading">
+            <h3 id="m3d-results-title">Remote Epitaxy Process</h3>
+            <a class="section-link" href="publications.html#advanced-materials-remote-epitaxy">Advanced Materials paper</a>
+          </div>
+          <div class="research-figures">
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/m3d-lpale-preparation.png" width="476" height="210" loading="lazy" decoding="async" alt="Oxygen-radical oxidation, selective removal of epitaxial graphene in deionized water, and hydrogen-plasma healing">
+              </div>
+              <figcaption><span class="research-figure-title">Graphene buffer layer preparation</span>Layer-by-layer liquid-phase atomic layer exfoliation (LPALE)</figcaption>
+            </figure>
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/m3d-remote-epitaxy-membrane.png" width="476" height="220" loading="lazy" decoding="async" alt="Wafer-scale graphene buffer layer, single-crystal GaN growth by remote epitaxy, and release of a III–nitride membrane">
+              </div>
+              <figcaption><span class="research-figure-title">Remote epitaxy and membrane release</span>Single-crystal GaN growth and wafer-scale III–nitride membrane production</figcaption>
+            </figure>
+          </div>
+          <div class="research-source">
+            <p>Wafer-Scale Uniform Graphene Buffer Layer on SiC by Liquid-Phase Atomic-Layer Exfoliation for III–Nitride Remote Epitaxy</p>
+            <p class="meta"><i>Advanced Materials</i> · Accepted · Joint first author</p>
+          </div>
+        </section>
+      </section>
+      <section id="methods" class="research-theme" aria-labelledby="methods-title">
+        <div class="research-intro">
+          <h2 id="methods-title">Fabrication Methods</h2>
+          <p>I use atomic layer processes to control thin-film structure and defects, then pattern and integrate these materials into devices.</p>
+        </div>
+        <div class="research-projects">
+          <div class="research-project">
+            <h3>Atomic Layer Processing</h3>
+            <dl class="method-details">
+              <div><dt>Deposition</dt><dd>Plasma-enhanced atomic layer deposition (PEALD) of functional metal oxides.</dd></div>
+              <div><dt>Annealing and reduction</dt><dd>Low-temperature atomic layer annealing and in situ atomic layer reduction to tune crystallinity and defects.</dd></div>
+              <div><dt>Atomic layer etching</dt><dd>Layer-by-layer removal of 2D and dielectric materials.</dd></div>
+            </dl>
+          </div>
+          <div class="research-project">
+            <h3>Device Fabrication</h3>
+            <dl class="method-details">
+              <div><dt>Physical vapor deposition</dt><dd>Sputtering and evaporation for thin films and electrodes.</dd></div>
+              <div><dt>Lithography</dt><dd>Optical lithography to define device features.</dd></div>
+              <div><dt>Plasma etching</dt><dd>Reactive-ion etching (RIE) and deep reactive-ion etching (DRIE) for pattern transfer.</dd></div>
+            </dl>
+          </div>
+        </div>
+        <section class="research-results" aria-labelledby="method-examples-title">
+          <div class="section-heading">
+            <h3 id="method-examples-title">Atomic Layer Processing Examples</h3>
+          </div>
+          <div class="research-figures">
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/atomic-layer-cycle.webp" width="472" height="473" loading="lazy" decoding="async" alt="Plasma-enhanced atomic layer deposition cycle with precursor pulse, precursor purge, plasma reactant pulse and by-product purge">
+              </div>
+              <figcaption><span class="research-figure-title">Plasma-enhanced deposition cycle</span>Precursor dosing and purging, followed by plasma exposure and a by-product purge.</figcaption>
+            </figure>
+            <figure class="detail-figure research-figure">
+              <div class="research-figure-image">
+                <img src="assets/atomic-layer-engineering.webp" width="851" height="689" loading="lazy" decoding="async" alt="TiO₂ deposition cycle design, cross-sectional microscopy, and measured film properties">
+              </div>
+              <figcaption><span class="research-figure-title"><a class="text-link" href="publications.html#tio2-gradient">Phase-gradient TiO₂ films</a></span>Amorphous and crystalline layers, with microscopy and measurements of film properties.</figcaption>
+            </figure>
+          </div>
+        </section>
+      </section>
+      <section id="earlier-work" class="detail-section">
+        <h2>Earlier Work</h2>
+        <div class="project-grid">
+          <article class="project">
+            <figure class="project-image"><img src="assets/flexible-capacitor-research.webp" width="1106" height="825" loading="lazy" decoding="async" alt="Flexible capacitor device diagrams, microscopy, and journal cover"><figcaption>Nanostructured flexible capacitors</figcaption></figure>
+            <div class="project-copy"><h3>Flexible Electronics</h3><p>Low-temperature crystallization and conformal deposition of high-permittivity oxides on patterned polymer substrates.</p><a class="text-link" href="publications.html#flexible-capacitor">Flexible capacitor paper</a></div>
+          </article>
+          <article class="project">
+            <figure class="project-image"><img src="assets/electrochemical-devices.webp" width="907" height="902" loading="lazy" decoding="async" alt="Solid oxide fuel cell cross-sections and electrochemical measurements"><figcaption>Electrochemical devices</figcaption></figure>
+            <div class="project-copy"><h3>Fuel Cells and Gas Sensors</h3><p>Pt-alloy cathodes for low-temperature solid oxide fuel cells and nanoscale catalysts for gas sensing.</p><a class="text-link" href="publications.html#fuel-cell">Fuel cell paper</a></div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer id="contact" class="footer">
+    <div class="wrap footer-contact">
+      <h2>Contact</h2>
+      <div class="footer-links">
+        <a href="mailto:jayhyeonglee@snu.ac.kr">jayhyeonglee@snu.ac.kr</a>
+        <a href="https://www.linkedin.com/in/jaehyeong-lee-201252300/">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
