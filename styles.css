@@ -341,8 +341,18 @@ strong { font-weight: inherit; color: var(--ink); text-decoration: underline; te
 .record-list > div { display: grid; grid-template-columns: 12rem minmax(0,1fr); gap: .35rem 1.4rem; padding-block: .95rem; border-bottom: 1px solid var(--line); }
 .record-list dt { color: var(--blue); font-size: .94rem; }
 .record-list dd p { margin-top: .25rem; }
-.affiliation-logos { display: flex; flex-wrap: wrap; gap: .85rem 1.4rem; list-style: none; padding: 1.6rem 0 0; margin: 0; align-items: center; }
-.affiliation-logos img { width: auto; height: auto; max-height: 2.5rem; max-width: 8rem; object-fit: contain; }
+.affiliation-logos { display: grid; gap: .85rem; padding-top: 1.6rem; }
+.affiliation-logo-row {
+  display: grid;
+  grid-template-columns: minmax(0, 8rem) minmax(0, 8rem) minmax(0, 2.72rem) minmax(0, 8rem);
+  align-items: center;
+  gap: clamp(.5rem, 2vw, 1.4rem);
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.affiliation-logo-row + .affiliation-logo-row { grid-template-columns: minmax(0, 2.5rem) minmax(0, 6rem) minmax(0, 8rem); }
+.affiliation-logo-row img { width: auto; height: auto; max-height: 2.5rem; object-fit: contain; object-position: left center; }
 .news-entry {
   display: grid;
   grid-template-columns: minmax(9rem, 11rem) minmax(0, 1fr);
