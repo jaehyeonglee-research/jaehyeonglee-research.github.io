@@ -50,6 +50,16 @@
 
       <section class="detail-section" aria-labelledby="map-title">
         <h2 id="map-title">Collaboration Map</h2>
+        <svg class="collaboration-map-filters" width="0" height="0" aria-hidden="true" focusable="false">
+          <filter id="collaboration-map-palette" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+            <!-- The red channel ranges from 182 on land to 239 in the water. -->
+            <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -4.473684 0 0 0 4.192982" result="land-mask"/>
+            <feFlood class="collaboration-map-land" result="land-color"/>
+            <feComposite in="land-color" in2="land-mask" operator="in" result="land"/>
+            <feFlood class="collaboration-map-water" result="water"/>
+            <feComposite in="land" in2="water" operator="over"/>
+          </filter>
+        </svg>
         <figure class="collaboration-map">
           <figcaption>World</figcaption>
           <div class="collaboration-map-composition">

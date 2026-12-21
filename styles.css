@@ -360,12 +360,15 @@ strong { font-weight: inherit; color: var(--ink); text-decoration: underline; te
 .news-entry .media-grid { max-width: 46rem; margin-top: .65rem; }
 .news-entry .detail-figure img { max-height: 26rem; }
 .collaboration-list:first-child { padding-top: 0; }
+.collaboration-map-filters { position: absolute; }
+.collaboration-map-land { flood-color: var(--line-accent); }
+.collaboration-map-water { flood-color: var(--paper); }
 .collaboration-map-composition {
   --inset-width: clamp(15rem, 26%, 18rem);
   display: grid;
   grid-template-columns: minmax(0, 1fr) var(--inset-width);
   align-items: center;
-  background: #eff5fc;
+  background: var(--paper);
 }
 .collaboration-map {
   overflow: hidden;
@@ -379,8 +382,8 @@ strong { font-weight: inherit; color: var(--ink); text-decoration: underline; te
   background: var(--paper);
   color: var(--blue-deep);
 }
-.collaboration-map-surface { position: relative; background: #eff5fc; }
-.collaboration-map-surface img { width: 100%; height: auto; }
+.collaboration-map-surface { position: relative; background: var(--paper); }
+.collaboration-map-surface img { width: 100%; height: auto; filter: url("#collaboration-map-palette"); }
 .collaboration-map-world { grid-column: 1 / -1; grid-row: 1; width: calc(107% - var(--inset-width)); }
 .collaboration-map-inset {
   grid-column: 2;
@@ -405,7 +408,7 @@ strong { font-weight: inherit; color: var(--ink); text-decoration: underline; te
   gap: .3rem;
   min-height: 2.75rem;
   padding-inline: .3rem;
-  color: #15345c;
+  color: var(--blue-deep);
   font-size: .8125rem;
   line-height: 1.2;
   text-decoration: none;
@@ -418,19 +421,19 @@ strong { font-weight: inherit; color: var(--ink); text-decoration: underline; te
   height: .75rem;
   border: 2px solid #fff;
   border-radius: 50%;
-  background: #174c94;
-  box-shadow: 0 0 0 2px #406798;
+  background: var(--blue);
+  box-shadow: 0 0 0 2px var(--blue);
   content: "";
 }
 .collaboration-map-pin span {
   padding: .26rem .35rem;
-  border: 1px solid #c4d5e9;
+  border: 1px solid var(--line-accent);
   border-radius: .3rem;
-  background: #f8fbff;
+  background: #fff;
 }
-.collaboration-map-pin small { display: block; margin-top: .12rem; color: #3d5879; font-size: .75rem; }
+.collaboration-map-pin small { display: block; margin-top: .12rem; color: var(--muted); font-size: .75rem; }
 .collaboration-map-pin:is(:hover, :focus-visible) { z-index: 1; }
-.collaboration-map-pin:is(:hover, :focus-visible) span { border-color: #7297c8; background: #fff; text-decoration: underline; }
+.collaboration-map-pin:is(:hover, :focus-visible) span { border-color: var(--blue); background: var(--blue-wash); text-decoration: underline; }
 .pin-label-left { flex-direction: row-reverse; text-align: right; transform: translate(calc(-100% + .675rem), -50%); }
 .collaboration-map-inset .collaboration-map-pin {
   flex-direction: column;
