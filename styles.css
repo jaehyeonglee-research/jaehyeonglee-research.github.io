@@ -346,13 +346,15 @@ strong { font-weight: inherit; color: var(--ink); text-decoration: underline; te
   display: grid;
   grid-template-columns: minmax(0, 8rem) minmax(0, 8rem) minmax(0, 2.72rem) minmax(0, 8rem);
   align-items: center;
+  justify-content: center;
+  justify-items: center;
   gap: clamp(.5rem, 2vw, 1.4rem);
   list-style: none;
   padding: 0;
   margin: 0;
 }
 .affiliation-logo-row + .affiliation-logo-row { grid-template-columns: minmax(0, 2.5rem) minmax(0, 6rem) minmax(0, 8rem); }
-.affiliation-logo-row img { width: auto; height: auto; max-height: 2.5rem; object-fit: contain; object-position: left center; }
+.affiliation-logo-row img { width: auto; height: auto; max-height: 2.5rem; object-fit: contain; }
 .news-entry {
   display: grid;
   grid-template-columns: minmax(9rem, 11rem) minmax(0, 1fr);
